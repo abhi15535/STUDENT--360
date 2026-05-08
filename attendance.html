@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student 360 | Attendance</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="admin-shell">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <span class="brand-mark">360°</span>
+        <div>
+          <h2>Student 360</h2>
+          <p>Admin Portal</p>
+        </div>
+      </div>
+      <nav class="sidebar-nav">
+        <a class="nav-item" href="admin.html">Dashboard</a>
+        <a class="nav-item" href="all-students.html">All Students</a>
+        <a class="nav-item" href="analytics.html">Analytics</a>
+        <a class="nav-item" href="exam-management.html">Exam Management</a>
+        <a class="nav-item active" href="attendance.html">Attendance</a>
+        <a class="nav-item" href="reports.html">Reports</a>
+        <a class="nav-item" href="settings.html">Settings</a>
+      </nav>
+      <div class="sidebar-footer">
+        <div class="user-chip">
+          <span>AU</span>
+          <div>
+            <strong>Admin User</strong>
+            <small>admin@aec.edu.in</small>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <main class="admin-content">
+      <header class="topbar">
+        <div>
+          <h1>Batch Attendance</h1>
+          <p>View day-wise attendance for every student in a batch</p>
+        </div>
+        <div class="topbar-actions">
+          <div class="search-box"><span>🔍</span><input placeholder="Search students, exams..." /></div>
+          <button class="secondary-btn">Logout</button>
+          <button class="primary-btn">Refresh</button>
+        </div>
+      </header>
+
+      <section class="card-panel attendance-panel">
+        <div class="input-row"><label>Batch ID</label><select><option>— Select a batch —</option><option>Batch 2024</option></select></div>
+        <div class="attendance-stats">
+          <div class="stat-card"><strong>0</strong><span>Students</span></div>
+          <div class="stat-card"><strong>0</strong><span>Present</span></div>
+          <div class="stat-card"><strong>0</strong><span>Absent</span></div>
+          <div class="stat-card accent"><strong>0%</strong><span>Avg Attendance</span></div>
+        </div>
+        <div class="attendance-grid">
+          <div class="panel-card"><h3>Batch Summary</h3><p>Select a batch to view attendance.</p></div>
+          <div class="panel-card"><h3>Selected Student Day-wise Attendance</h3><p>Choose a batch with student roll numbers to see day-wise attendance.</p></div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

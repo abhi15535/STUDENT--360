@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student 360 | Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="admin-shell">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <span class="brand-mark">360°</span>
+        <div>
+          <h2>Student 360</h2>
+          <p>Admin Portal</p>
+        </div>
+      </div>
+      <nav class="sidebar-nav">
+        <a class="nav-item active" href="index.html">Dashboard</a>
+        <a class="nav-item" href="all-students.html">All Students</a>
+        <a class="nav-item" href="analytics.html">Analytics</a>
+        <a class="nav-item" href="exam-management.html">Exam Management</a>
+        <a class="nav-item" href="attendance.html">Attendance</a>
+        <a class="nav-item" href="reports.html">Reports</a>
+        <a class="nav-item" href="settings.html">Settings</a>
+      </nav>
+      <div class="sidebar-footer">
+        <div class="user-chip">
+          <span>AU</span>
+          <div>
+            <strong>Admin User</strong>
+            <small>admin@aec.edu.in</small>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <main class="admin-content">
+      <header class="topbar">
+        <div>
+          <h1>Dashboard</h1>
+          <p>Welcome back, admin</p>
+        </div>
+        <div class="topbar-actions">
+          <div class="search-box"><span>🔍</span><input placeholder="Search students, exams..." /></div>
+          <button class="secondary-btn">Logout</button>
+          <button class="primary-btn">+ Schedule Exam</button>
+        </div>
+      </header>
+
+      <section class="hero-card">
+        <div class="hero-copy">
+          <span class="eyebrow">Batch 2024 Control Center</span>
+          <h2>Placement operations, assessments, and analytics in one place.</h2>
+          <p>Monitor student performance, manage tests, and review reports from a single dashboard.</p>
+          <div class="hero-stats">
+            <span>248 Students</span>
+            <span>81.4 Avg PI</span>
+            <span>7 Interviews Pending</span>
+          </div>
+        </div>
+        <div class="hero-chart">
+          <div class="chart-ring"><strong>81</strong><small>Batch Avg</small></div>
+        </div>
+      </section>
+
+      <section class="kpi-grid">
+        <article class="kpi-card"><span class="kpi-icon">👥</span><strong>0</strong><p>Total Students</p><small>Live roster</small></article>
+        <article class="kpi-card"><span class="kpi-icon">📊</span><strong>0.0</strong><p>Avg Placement Index</p><small>Calculated from roster</small></article>
+        <article class="kpi-card"><span class="kpi-icon">✅</span><strong>0</strong><p>Placement Ready</p><small>Status = Ready</small></article>
+        <article class="kpi-card"><span class="kpi-icon">🗓️</span><strong>0</strong><p>Scheduled Exams</p><small>Active plan</small></article>
+      </section>
+
+      <section class="row-grid">
+        <article class="panel-card">
+          <h2>Recent Activity</h2>
+          <p>No recent activity available.</p>
+          <small>Waiting for live events</small>
+        </article>
+        <article class="panel-card">
+          <h2>Avg Skill Scores</h2>
+          <div class="progress-item"><span>CRT / Aptitude</span><div class="progress"><div style="width:76%"></div></div><strong>76%</strong></div>
+          <div class="progress-item"><span>Coding</span><div class="progress"><div style="width:74%"></div></div><strong>74%</strong></div>
+          <div class="progress-item"><span>Interview</span><div class="progress"><div style="width:79%"></div></div><strong>79%</strong></div>
+        </article>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

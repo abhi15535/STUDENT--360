@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student 360 | My Profile</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="admin-shell">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <span class="brand-mark">360°</span>
+        <div>
+          <h2>Student 360</h2>
+          <p>Student Portal</p>
+        </div>
+      </div>
+      <nav class="sidebar-nav">
+        <a class="nav-item" href="student.html">Dashboard</a>
+        <a class="nav-item" href="student-scores.html">My Scores</a>
+        <a class="nav-item" href="student-leaderboard.html">Leaderboard</a>
+        <a class="nav-item" href="student-upcoming.html">Upcoming Exams</a>
+        <a class="nav-item" href="student-results.html">My Results</a>
+        <a class="nav-item active" href="student-profile.html">My Profile</a>
+        <a class="nav-item" href="student-coding.html">Coding Profile</a>
+        <a class="nav-item" href="student-attendance.html">Attendance</a>
+        <a class="nav-item" href="student-repos.html">My Git Repos</a>
+      </nav>
+      <div class="sidebar-footer">
+        <div class="user-chip">
+          <span>YR</span>
+          <div>
+            <strong>Yelamanchili Rama Sai Abhinav</strong>
+            <small>23mh1a4271@acoe.edu.in</small>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <main class="admin-content">
+      <header class="topbar">
+        <div>
+          <h1>My Profile</h1>
+          <p>Welcome to your student dashboard</p>
+        </div>
+        <div class="topbar-actions">
+          <div class="search-box"><span>🔍</span><input placeholder="Search portal..." /></div>
+          <button class="secondary-btn">Logout</button>
+        </div>
+      </header>
+
+      <section class="card-panel">
+        <h2>My Profile</h2>
+        <p>Personal information</p>
+        <div class="form-grid">
+          <article class="card-panel" style="padding:24px;">
+            <div class="input-row half"><label>Full Name</label><input value="Yelamanchili Rama Sai Abhinav" readonly /></div>
+            <div class="input-row half"><label>Roll Number</label><input value="23MH1A4271" readonly /></div>
+            <div class="input-row half"><label>Mobile</label><input value="8790315535" readonly /></div>
+            <div class="input-row half"><label>Email</label><input value="23mh1a4271@acoe.edu.in" readonly /></div>
+            <div class="input-row half"><label>Account Status</label><input value="Verified" readonly /></div>
+            <div class="input-row half"><label>Branch</label><input value="AIML2" readonly /></div>
+            <div class="input-row half"><label>College</label><input value="ACET" readonly /></div>
+            <div class="input-row half"><label>Academic Year</label><input value="2027" readonly /></div>
+          </article>
+          <article class="panel-card">
+            <h2>My PI Score Card</h2>
+            <div style="background:#0f172a;color:#fff;border-radius:22px;padding:32px;text-align:center;">
+              <h1>88</h1>
+              <p style="margin:0.5rem 0 0;">/100</p>
+            </div>
+            <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px;">
+              <div style="background:#f8fafc;border-radius:16px;padding:12px;text-align:center;"><strong>0</strong><p>Blocked</p></div>
+              <div style="background:#f8fafc;border-radius:16px;padding:12px;text-align:center;"><strong>0</strong><p>Dropped</p></div>
+              <div style="background:#f8fafc;border-radius:16px;padding:12px;text-align:center;"><strong>0</strong><p>On Hold</p></div>
+            </div>
+            <h3 style="margin-top:24px;">Current Courses</h3>
+            <div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;">
+              <div class="kpi-card" style="padding:18px;">Level-1</div>
+              <div class="kpi-card" style="padding:18px;">Level-2</div>
+              <div class="kpi-card" style="padding:18px;">SQL</div>
+              <div class="kpi-card" style="padding:18px;">Level-3</div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

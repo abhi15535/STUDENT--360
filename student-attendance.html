@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student 360 | Attendance</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="admin-shell">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <span class="brand-mark">360°</span>
+        <div>
+          <h2>Student 360</h2>
+          <p>Student Portal</p>
+        </div>
+      </div>
+      <nav class="sidebar-nav">
+        <a class="nav-item" href="student.html">Dashboard</a>
+        <a class="nav-item" href="student-scores.html">My Scores</a>
+        <a class="nav-item" href="student-leaderboard.html">Leaderboard</a>
+        <a class="nav-item" href="student-upcoming.html">Upcoming Exams</a>
+        <a class="nav-item" href="student-results.html">My Results</a>
+        <a class="nav-item" href="student-profile.html">My Profile</a>
+        <a class="nav-item" href="student-coding.html">Coding Profile</a>
+        <a class="nav-item active" href="student-attendance.html">Attendance</a>
+        <a class="nav-item" href="student-repos.html">My Git Repos</a>
+      </nav>
+      <div class="sidebar-footer">
+        <div class="user-chip">
+          <span>YR</span>
+          <div>
+            <strong>Yelamanchili Rama Sai Abhinav</strong>
+            <small>23mh1a4271@acoe.edu.in</small>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <main class="admin-content">
+      <header class="topbar">
+        <div>
+          <h1>My Attendance</h1>
+          <p>Welcome to your student dashboard</p>
+        </div>
+        <div class="topbar-actions">
+          <div class="search-box"><span>🔍</span><input placeholder="Search portal..." /></div>
+          <button class="secondary-btn">Logout</button>
+        </div>
+      </header>
+
+      <section class="card-panel">
+        <div class="input-row half"><label>Select Course:</label><select><option>— Choose a course —</option></select></div>
+        <div class="attendance-stats">
+          <div class="stat-card"><strong>0</strong><span>Present</span></div>
+          <div class="stat-card"><strong>0</strong><span>Absent</span></div>
+          <div class="stat-card"><strong>0</strong><span>Leave</span></div>
+          <div class="stat-card accent"><strong>0%</strong><span>Attendance %</span></div>
+        </div>
+        <div class="attendance-grid">
+          <div class="card-panel" style="padding:24px;">
+            <h2>Calendar View</h2>
+            <div style="display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;margin-top:16px;"> 
+              <div style="padding:18px;border-radius:18px;background:#f8fafc;text-align:center;">Sun</div>
+              <div style="padding:18px;border-radius:18px;background:#f8fafc;text-align:center;">Mon</div>
+              <div style="padding:18px;border-radius:18px;background:#f8fafc;text-align:center;">Tue</div>
+              <div style="padding:18px;border-radius:18px;background:#f8fafc;text-align:center;">Wed</div>
+              <div style="padding:18px;border-radius:18px;background:#f8fafc;text-align:center;">Thu</div>
+              <div style="padding:18px;border-radius:18px;background:#f8fafc;text-align:center;">Fri</div>
+              <div style="padding:18px;border-radius:18px;background:#f8fafc;text-align:center;">Sat</div>
+            </div>
+          </div>
+          <div class="panel-card">
+            <h2>Legend</h2>
+            <div class="toggle-row"><span>Present</span><span style="width:24px;height:24px;border-radius:12px;background:#d9f6de;"></span></div>
+            <div class="toggle-row"><span>Absent</span><span style="width:24px;height:24px;border-radius:12px;background:#fde2e2;"></span></div>
+            <div class="toggle-row"><span>Leave</span><span style="width:24px;height:24px;border-radius:12px;background:#fff2cc;"></span></div>
+            <div class="toggle-row"><span>No Record</span><span style="width:24px;height:24px;border-radius:12px;background:#f8fafc;border:1px solid #e5e7eb;"></span></div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

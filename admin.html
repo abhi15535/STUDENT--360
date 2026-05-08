@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student 360 | Admin Portal</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="admin-shell">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <span class="brand-mark">360°</span>
+        <div>
+          <h2>Student 360</h2>
+          <p>Admin Portal</p>
+        </div>
+      </div>
+      <nav class="sidebar-nav">
+        <a class="nav-item active" href="admin.html">Dashboard</a>
+        <a class="nav-item" href="all-students.html">All Students</a>
+        <a class="nav-item" href="analytics.html">Analytics</a>
+        <a class="nav-item" href="exam-management.html">Exam Management</a>
+        <a class="nav-item" href="attendance.html">Attendance</a>
+        <a class="nav-item" href="reports.html">Reports</a>
+        <a class="nav-item" href="settings.html">Settings</a>
+      </nav>
+      <div class="sidebar-footer">
+        <div class="user-chip">
+          <span>AU</span>
+          <div>
+            <strong>Admin User</strong>
+            <small>admin@aec.edu.in</small>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <main class="admin-content">
+      <header class="topbar">
+        <div>
+          <h1>Dashboard</h1>
+          <p>Welcome back, admin</p>
+        </div>
+        <div class="topbar-actions">
+          <div class="search-box"><span>🔍</span><input placeholder="Search students, exams..." /></div>
+          <button class="secondary-btn">Logout</button>
+          <button class="primary-btn">+ Schedule Exam</button>
+        </div>
+      </header>
+
+      <section class="hero-card">
+        <div class="hero-copy">
+          <span class="eyebrow">Batch 2024 Control Center</span>
+          <h2>Placement operations, assessments, and analytics in one place.</h2>
+          <p>Monitor student performance, manage tests, and review reports from a single dashboard.</p>
+          <div class="hero-stats">
+            <span>248 Students</span>
+            <span>81.4 Avg PI</span>
+            <span>7 Interviews Pending</span>
+          </div>
+        </div>
+        <div class="hero-chart">
+          <div class="chart-ring"><strong>81</strong><small>Batch Avg</small></div>
+        </div>
+      </section>
+
+      <section class="kpi-grid">
+        <article class="kpi-card"><span class="kpi-icon">👥</span><strong>0</strong><p>Total Students</p><small>Live roster</small></article>
+        <article class="kpi-card"><span class="kpi-icon">📊</span><strong>0.0</strong><p>Avg Placement Index</p><small>Calculated from roster</small></article>
+        <article class="kpi-card"><span class="kpi-icon">✅</span><strong>0</strong><p>Placement Ready</p><small>Status = Ready</small></article>
+        <article class="kpi-card"><span class="kpi-icon">🗓️</span><strong>0</strong><p>Scheduled Exams</p><small>Active plan</small></article>
+      </section>
+
+      <section class="section-group" id="students">
+        <div class="section-header"><h2>Top Students</h2><a href="all-students.html">View All →</a></div>
+        <div class="table-card">
+          <table>
+            <thead><tr><th>Student</th><th>Index</th><th>CRT</th><th>Coding</th><th>Interview</th><th>Well-being</th><th>Status</th></tr></thead>
+            <tbody><tr><td colspan="7">No student data available yet.</td></tr></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="row-grid">
+        <article class="panel-card">
+          <h2>Recent Activity</h2>
+          <p>No recent activity available.</p>
+          <small>Waiting for live events</small>
+        </article>
+        <article class="panel-card">
+          <h2>Avg Skill Scores</h2>
+          <div class="progress-item"><span>CRT / Aptitude</span><div class="progress"><div style="width:76%"></div></div><strong>76%</strong></div>
+          <div class="progress-item"><span>Coding</span><div class="progress"><div style="width:74%"></div></div><strong>74%</strong></div>
+          <div class="progress-item"><span>Interview</span><div class="progress"><div style="width:79%"></div></div><strong>79%</strong></div>
+        </article>
+      </section>
+
+      <section class="section-group" id="analytics">
+        <div class="section-header"><h2>Analytics</h2></div>
+        <div class="wide-grid">
+          <article class="chart-card">
+            <h3>Score Distribution</h3>
+            <div class="progress-item"><span>CRT / Aptitude</span><div class="progress"><div style="width:76%"></div></div><strong>76%</strong></div>
+            <div class="progress-item"><span>Coding</span><div class="progress"><div style="width:74%"></div></div><strong>74%</strong></div>
+            <div class="progress-item"><span>Interview</span><div class="progress"><div style="width:79%"></div></div><strong>79%</strong></div>
+            <div class="progress-item"><span>Communication</span><div class="progress"><div style="width:81%"></div></div><strong>81%</strong></div>
+          </article>
+          <article class="chart-card">
+            <h3>Placement Readiness</h3>
+            <div class="donut-card">
+              <div class="donut-inner"><strong>38%</strong><span>Placement Ready</span></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-group" id="exam">
+        <div class="section-header"><h2>Exam Management</h2></div>
+        <div class="form-grid">
+          <article class="form-panel card-panel">
+            <h3>Create New Exam</h3>
+            <div class="input-row"><label>Exam Title</label><input placeholder="e.g. CRT Mock Test #9" /></div>
+            <div class="input-row half"><label>Type</label><select><option>Mock Test</option><option>Final Exam</option></select></div>
+            <div class="input-row half"><label>Subject</label><select><option>General</option><option>Coding</option></select></div>
+            <div class="input-row half"><label>Duration</label><select><option>60 min</option><option>90 min</option></select></div>
+            <div class="input-row half"><label>Date</label><input type="date" /></div>
+            <div class="input-row half"><label>Assign To</label><select><option>All Students</option><option>Batch 2024</option></select></div>
+            <div class="input-row"><label>Description</label><textarea placeholder="Add instructions, syllabus, or platform notes."></textarea></div>
+            <button class="primary-btn">Schedule Exam</button>
+          </article>
+          <article class="panel-card">
+            <h3>Upcoming Exams</h3>
+            <p>No upcoming exams scheduled.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-group" id="attendance">
+        <div class="section-header"><h2>Batch Attendance</h2></div>
+        <div class="attendance-panel">
+          <div class="input-row"><label>Batch ID</label><select><option>— Select a batch —</option><option>Batch 2024</option></select></div>
+          <div class="attendance-stats">
+            <div class="stat-card"><strong>0</strong><span>Students</span></div>
+            <div class="stat-card"><strong>0</strong><span>Present</span></div>
+            <div class="stat-card"><strong>0</strong><span>Absent</span></div>
+            <div class="stat-card accent"><strong>0%</strong><span>Avg Attendance</span></div>
+          </div>
+          <div class="attendance-grid">
+            <div class="panel-card"><h3>Batch Summary</h3><p>Select a batch to view attendance.</p></div>
+            <div class="panel-card"><h3>Selected Student Day-wise Attendance</h3><p>Choose a batch with student roll numbers to see day-wise attendance.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-group" id="reports">
+        <div class="section-header"><h2>Reports</h2><button class="secondary-btn">Sync Now</button></div>
+        <div class="report-tabs">
+          <button class="report-tab active">Placement Report</button>
+          <button class="report-tab">Interview Report</button>
+          <button class="report-tab">Coding Report</button>
+        </div>
+        <div class="report-content card-panel">
+          <h3>Placement Report</h3>
+          <p>Placement index summary, readiness split, and top rankings.</p>
+          <ul>
+            <li>Total Students: 0</li>
+            <li>Avg Placement Index: 0.0</li>
+            <li>Placement Ready: 0</li>
+            <li>Top Rank: NA</li>
+            <li>Scheduled Exams: 0</li>
+          </ul>
+          <button class="secondary-btn">Download PDF</button>
+        </div>
+      </section>
+
+      <section class="section-group" id="settings">
+        <div class="section-header"><h2>Settings</h2></div>
+        <div class="settings-grid">
+          <article class="card-panel">
+            <h3>Platform Settings</h3>
+            <div class="toggle-row"><span>Auto-sync to SharePoint</span><label class="switch"><input type="checkbox" checked /><span class="slider"></span></label></div>
+            <div class="toggle-row"><span>Email Notifications</span><label class="switch"><input type="checkbox" checked /><span class="slider"></span></label></div>
+            <div class="toggle-row"><span>Auto-generate PI Score</span><label class="switch"><input type="checkbox" checked /><span class="slider"></span></label></div>
+          </article>
+          <article class="card-panel">
+            <h3>PI Score Weights</h3>
+            <div class="input-row half"><label>Coding (%)</label><input type="number" value="30" /></div>
+            <div class="input-row half"><label>CRT (%)</label><input type="number" value="25" /></div>
+            <div class="input-row half"><label>Interview (%)</label><input type="number" value="25" /></div>
+            <div class="input-row half"><label>Communication (%)</label><input type="number" value="10" /></div>
+            <button class="primary-btn">Update Weights</button>
+          </article>
+          <article class="card-panel">
+            <h3>Admin Security</h3>
+            <div class="input-row"><label>Current Password</label><input type="password" placeholder="Current Password" /></div>
+            <div class="input-row half"><label>New Password</label><input type="password" placeholder="New Password" /></div>
+            <div class="input-row half"><label>Confirm Password</label><input type="password" placeholder="Confirm Password" /></div>
+            <button class="primary-btn">Change Password</button>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

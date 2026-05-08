@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student 360 | Settings</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="admin-shell">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <span class="brand-mark">360°</span>
+        <div>
+          <h2>Student 360</h2>
+          <p>Admin Portal</p>
+        </div>
+      </div>
+      <nav class="sidebar-nav">
+        <a class="nav-item" href="admin.html">Dashboard</a>
+        <a class="nav-item" href="all-students.html">All Students</a>
+        <a class="nav-item" href="analytics.html">Analytics</a>
+        <a class="nav-item" href="exam-management.html">Exam Management</a>
+        <a class="nav-item" href="attendance.html">Attendance</a>
+        <a class="nav-item" href="reports.html">Reports</a>
+        <a class="nav-item active" href="settings.html">Settings</a>
+      </nav>
+      <div class="sidebar-footer">
+        <div class="user-chip">
+          <span>AU</span>
+          <div>
+            <strong>Admin User</strong>
+            <small>admin@aec.edu.in</small>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <main class="admin-content">
+      <header class="topbar">
+        <div>
+          <h1>Settings</h1>
+          <p>System configuration and preferences</p>
+        </div>
+        <div class="topbar-actions">
+          <div class="search-box"><span>🔍</span><input placeholder="Search students, exams..." /></div>
+          <button class="secondary-btn">Logout</button>
+        </div>
+      </header>
+
+      <section class="settings-grid">
+        <article class="card-panel">
+          <h3>Platform Settings</h3>
+          <div class="toggle-row"><span>Auto-sync to SharePoint</span><label class="switch"><input type="checkbox" checked /><span class="slider"></span></label></div>
+          <div class="toggle-row"><span>Email Notifications</span><label class="switch"><input type="checkbox" checked /><span class="slider"></span></label></div>
+          <div class="toggle-row"><span>Auto-generate PI Score</span><label class="switch"><input type="checkbox" checked /><span class="slider"></span></label></div>
+        </article>
+        <article class="card-panel">
+          <h3>PI Score Weights</h3>
+          <div class="input-row half"><label>Coding (%)</label><input type="number" value="30" /></div>
+          <div class="input-row half"><label>CRT (%)</label><input type="number" value="25" /></div>
+          <div class="input-row half"><label>Interview (%)</label><input type="number" value="25" /></div>
+          <div class="input-row half"><label>Communication (%)</label><input type="number" value="10" /></div>
+          <button class="primary-btn">Update Weights</button>
+        </article>
+        <article class="card-panel">
+          <h3>Admin Security</h3>
+          <div class="input-row"><label>Current Password</label><input type="password" placeholder="Current Password" /></div>
+          <div class="input-row half"><label>New Password</label><input type="password" placeholder="New Password" /></div>
+          <div class="input-row half"><label>Confirm Password</label><input type="password" placeholder="Confirm Password" /></div>
+          <button class="primary-btn">Change Password</button>
+        </article>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

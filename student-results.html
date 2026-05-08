@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student 360 | My Results</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="admin-shell">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <span class="brand-mark">360°</span>
+        <div>
+          <h2>Student 360</h2>
+          <p>Student Portal</p>
+        </div>
+      </div>
+      <nav class="sidebar-nav">
+        <a class="nav-item" href="student.html">Dashboard</a>
+        <a class="nav-item" href="student-scores.html">My Scores</a>
+        <a class="nav-item" href="student-leaderboard.html">Leaderboard</a>
+        <a class="nav-item" href="student-upcoming.html">Upcoming Exams</a>
+        <a class="nav-item active" href="student-results.html">My Results</a>
+        <a class="nav-item" href="student-profile.html">My Profile</a>
+        <a class="nav-item" href="student-coding.html">Coding Profile</a>
+        <a class="nav-item" href="student-attendance.html">Attendance</a>
+        <a class="nav-item" href="student-repos.html">My Git Repos</a>
+      </nav>
+      <div class="sidebar-footer">
+        <div class="user-chip">
+          <span>YR</span>
+          <div>
+            <strong>Yelamanchili Rama Sai Abhinav</strong>
+            <small>23mh1a4271@acoe.edu.in</small>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <main class="admin-content">
+      <header class="topbar">
+        <div>
+          <h1>My Results</h1>
+          <p>Welcome to your student dashboard</p>
+        </div>
+        <div class="topbar-actions">
+          <div class="search-box"><span>🔍</span><input placeholder="Search portal..." /></div>
+          <button class="secondary-btn">Logout</button>
+        </div>
+      </header>
+
+      <section class="card-panel">
+        <h2>My Results</h2>
+        <p>Completed assessments</p>
+        <table>
+          <thead><tr><th>Exam</th><th>Type</th><th>Date</th><th>Score</th><th>Grade</th></tr></thead>
+          <tbody>
+            <tr><td>Level-1</td><td>Course</td><td>APTLOGIC_2027_ACET</td><td>90</td><td>A+</td></tr>
+            <tr><td>Level-2</td><td>Course</td><td>APTLOGIC_2027_ACET</td><td>88</td><td>A</td></tr>
+            <tr><td>SQL</td><td>Course</td><td>SQL_BC_2027_DBMS_B3</td><td>86</td><td>B+</td></tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
